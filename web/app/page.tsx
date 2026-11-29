@@ -9,6 +9,9 @@ import policy from "@/public/data/policy.json";
 import bands from "@/public/data/p2m_bands.json";
 import trend from "@/public/data/monthly_trend.json";
 
+// The home page is the canonical address for "/" (each page sets its own)
+export const metadata = { alternates: { canonical: "/" } };
+
 // ₹21587.4 -> "₹21,587 cr"
 const crore = (v: number) => "₹" + Math.round(v).toLocaleString("en-IN") + " cr";
 

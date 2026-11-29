@@ -1,0 +1,18 @@
+# UPI Merchant Discount Rate (MDR) Impact Simulator
+
+> What India's new UPI Merchant Discount Rate (MDR) costs each payment, how much it raises in total, and who gets the money.
+
+Built by Aditya Khetarpal (portfolio: https://adityakhetarpal.vercel.app). Source code: https://github.com/AdityaKhetarpal/upi-mdr-simulator
+
+## Pages
+
+- [Overview](https://upi-mdr-simulator.vercel.app/): Fee calculator for one payment, the national fee pool, payment-size split, monthly UPI trend and every rule with its status
+- [Scenario lab](https://upi-mdr-simulator.vercel.app/scenario): Sliders for start date, rate, exempt share and caps; totals and the split between players update instantly
+- [Ask the data](https://upi-mdr-simulator.vercel.app/ask): Plain-English questions answered only from this project's data, with citations
+- [Method](https://upi-mdr-simulator.vercel.app/method): Data sources, assumptions and how every number is calculated
+
+## About the author
+
+- [Aditya Khetarpal, portfolio](https://adityakhetarpal.vercel.app): data, business and AI analyst projects
+- [GitHub](https://github.com/AdityaKhetarpal)
+- [LinkedIn](https://www.linkedin.com/in/adityakhetarpal)

@@ -33,6 +33,21 @@ export const metadata: Metadata = {
   },
 };
 
+// Structured data (JSON-LD) so search engines and AI assistants know what this site is and who built it
+const JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "UPI Merchant Discount Rate (MDR) Impact Simulator",
+  url: "https://upi-mdr-simulator.vercel.app",
+  description: ONE_LINER,
+  author: {
+    "@type": "Person",
+    name: "Aditya Khetarpal",
+    url: "https://adityakhetarpal.vercel.app",
+    sameAs: ["https://github.com/AdityaKhetarpal", "https://www.linkedin.com/in/adityakhetarpal"],
+  },
+};
+
 // "2026-10-10" -> "10 Oct 2026"
 function dateText(v: string): string {
   return new Date(v + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
@@ -42,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en">
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
         <header className="site-header">
           <div className="wrap">
             <Link href="/" className="site-name">
